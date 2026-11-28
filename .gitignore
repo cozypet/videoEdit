@@ -1,0 +1,18 @@
+# Footage, edit projects and renders stay on your Mac, never in git
+footage/
+projects/
+sfx/
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.wav
+*.mp3
+*.m4a
+
+# Tooling
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
